@@ -2,17 +2,6 @@
 
 基于 BERT 的 IMDB 影评情感二分类项目。整体依赖极简（torch / transformers / datasets / scikit-learn），适合作为 NLP 入门的上手项目与学习样例。
 
-## ✨ 特性
-
-- **自研轻量训练管线**：不依赖 `Trainer`，手动实现 AdamW 分组权重衰减、学习率线性预热 + 余弦退火、
-  梯度裁剪、混合精度（AMP）与早停（Early Stopping），训练细节完全自控；
-- **动态填充（Dynamic Padding）**：每个 batch 只填充到批内最长样本，而非统一填充到 256，
-  显著减少无效注意力计算，节省显存、加快训练；
-- **自建分类头**：`AutoModel` 编码器 + `Dropout + Linear`，结构透明、便于扩展；
-- **从零实现 Integrated Gradients**：梯度积分直接用 PyTorch autograd 完成（不依赖 Captum 等工具库），
-  附带完整性误差 δ 检验，并自绘 token 级红蓝高亮的 HTML 可视化；
-- **完整评估与工程化**：accuracy / precision / recall / f1 + 混淆矩阵 + sklearn 分类报告；
-  CLI 参数、固定随机种子、JSON 训练日志，保证实验可复现。
 
 ## 快速开始
 
