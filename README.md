@@ -133,8 +133,6 @@ imdb-bert-sentiment/
 - 可解释性算法：[Axiomatic Attribution for Deep Networks](https://arxiv.org/abs/1703.01365)（Sundararajan et al., 2017）；
 - 任务与超参设置参考了课程示例仓库 [iris2hu/nlp-tasks-examples-icip](https://github.com/iris2hu/nlp-tasks-examples-icip) 中的 IMDB-BERT notebook。
 
-本仓库为独立实现：训练循环、数据管线与可解释性算法均从底层编写，
-仅在任务设定与超参数上与上述参考保持一致。
 
 ## License
 
