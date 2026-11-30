@@ -1,8 +1,6 @@
 # BERT-IMDB 情感分类：轻量微调管线 + Integrated Gradients 可解释性
 
-基于 BERT 的 IMDB 影评情感二分类项目。与常见的 "调库 + HuggingFace Trainer" 写法不同，
-本项目**手写训练循环**、**自研批数据动态填充**、**从零实现 Integrated Gradients 可解释性算法**，
-整体依赖极简（torch / transformers / datasets / scikit-learn），适合作为 NLP 入门的上手项目与学习样例。
+基于 BERT 的 IMDB 影评情感二分类项目。整体依赖极简（torch / transformers / datasets / scikit-learn），适合作为 NLP 入门的上手项目与学习样例。
 
 ## ✨ 特性
 
