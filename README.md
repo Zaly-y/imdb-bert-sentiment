@@ -2,8 +2,6 @@
 
 基于 BERT 的 IMDB 影评情感二分类项目。整体依赖极简（torch / transformers / datasets / scikit-learn），适合作为 NLP 入门的上手项目与学习样例。
 
-训练循环、批数据动态填充与 Integrated Gradients 可解释性均为从零实现，不依赖 HuggingFace Trainer 与 Captum。
-
 
 ## 快速开始
 
