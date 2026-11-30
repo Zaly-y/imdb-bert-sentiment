@@ -2,6 +2,8 @@
 
 基于 BERT 的 IMDB 影评情感二分类项目。整体依赖极简（torch / transformers / datasets / scikit-learn），适合作为 NLP 入门的上手项目与学习样例。
 
+训练循环、批数据动态填充与 Integrated Gradients 可解释性均为从零实现，不依赖 HuggingFace Trainer 与 Captum。
+
 
 ## 快速开始
 
@@ -30,7 +32,7 @@ python main.py --max-samples -1 --epochs 3
 | `train_log.json` | 逐轮训练 / 验证指标日志 |
 | `attribution_t*.html` | Integrated Gradients token 级归因可视化 |
 
-`examples/` 目录提供了两份可提交的归因可视化样例（见下文）。
+`examples/` 目录提供了 4 份可提交的归因可视化样例（两个例句 × 正/负目标，见下文）。
 
 ## 命令行参数
 
@@ -82,7 +84,7 @@ weighted avg     0.8715    0.8700    0.8699       500
 [消极 | 0.807] I really didn't like this movie. It was both boring and predictable.
 [积极 | 0.524] The acting was great, but the plot was a bit confusing.
 [消极 | 0.920] I have complex feelings about this movie. Some parts were good, ...
-[积极 | 0.938] I watched it for the third time, and it's definitely one of my favorites!
+[积极 | 0.938] I watched it for the third time, and it's definitely one of my favorite movies!
 ```
 
 情感明确的句子置信度高且全部正确；语义混合的句子置信度仅 0.524（接近随机），符合直觉。
